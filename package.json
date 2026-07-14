@@ -1,6 +1,6 @@
 {
   "name": "steam-library-mcp",
-  "version": "0.3.0",
+  "version": "1.0.0",
   "description": "Steam library intelligence, wishlist watchtower, storage planning, and confirmed local actions.",
   "mcpName": "io.github.dark-hunt3r1/steam-library-mcp",
   "type": "module",
@@ -39,11 +39,13 @@
     "scripts/steam-weekly-watch.py",
     "scripts/verify-steam-config.mjs",
     "README.md",
+    "CHANGELOG.md",
     "server.json",
     ".env.example",
     "LICENSE"
   ],
   "license": "MIT",
+  "author": "Dark-Hunt3r1",
   "keywords": ["mcp", "steam", "wishlist", "game-library", "model-context-protocol"],
   "repository": { "type": "git", "url": "https://github.com/Dark-Hunt3r1/steam-library-mcp.git" },
   "homepage": "https://github.com/Dark-Hunt3r1/steam-library-mcp#readme",

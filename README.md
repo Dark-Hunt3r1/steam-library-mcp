@@ -368,6 +368,14 @@ Common paths checked:
 
 Set `STEAM_LOCAL_LIBRARY_PATH` if your Steam library is elsewhere.
 
+## Credits
+
+Steam Library MCP was conceived and directed by [@Dark-Hunt3r1](https://github.com/Dark-Hunt3r1), who defined its requirements, safety boundaries, and product decisions and remains its maintainer.
+
+OpenAI Codex was used as an AI development tool for substantial implementation, test creation and execution, documentation, security review, sanitization, and release preparation.
+
+This is an independent project and is not affiliated with or endorsed by Valve or OpenAI.
+
 ## Troubleshooting
 
 `STEAM_API_KEY is required`

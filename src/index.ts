@@ -217,7 +217,7 @@ function buildMatchedPayload(match: MatchResult<NormalizedGame> | undefined) {
 
 export function createServer(config: AppConfig, client = new SteamClient(config)): McpServer {
   const server = new McpServer(
-    { name: "steam-library-mcp", version: "0.3.0" },
+    { name: "steam-library-mcp", version: "1.0.0" },
     { instructions: SERVER_INSTRUCTIONS }
   );
 
