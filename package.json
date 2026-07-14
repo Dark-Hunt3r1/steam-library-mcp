@@ -18,7 +18,7 @@
     "setup:verify": "node scripts/verify-steam-config.mjs",
     "qa:full": "node scripts/full-qa.mjs",
     "weekly:report": "python scripts/steam-weekly-watch.py",
-    "test": "tsc -p tsconfig.test.json && node --test \"dist-test/test/**/*.test.js\"",
+    "test": "tsc -p tsconfig.test.json && node scripts/run-tests.mjs",
     "check": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
     "prepack": "tsc -p tsconfig.json"
   },
@@ -33,7 +33,11 @@
   "files": [
     "dist",
     "docs",
-    "scripts",
+    "scripts/discover-steam-accounts.mjs",
+    "scripts/full-qa.mjs",
+    "scripts/run-tests.mjs",
+    "scripts/steam-weekly-watch.py",
+    "scripts/verify-steam-config.mjs",
     "README.md",
     "server.json",
     ".env.example",
