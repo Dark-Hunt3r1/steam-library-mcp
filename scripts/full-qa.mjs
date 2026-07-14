@@ -88,7 +88,7 @@ async function main() {
   transport.stderr?.on("data", (chunk) => {
     childStderr = `${childStderr}${chunk.toString()}`.slice(-10000);
   });
-  const client = new Client({ name: "steam-library-mcp-full-qa", version: "0.3.0" });
+  const client = new Client({ name: "steam-library-mcp-full-qa", version: "1.0.0" });
 
   const call = async (name, toolArgs = {}, label = name) => {
     const began = Date.now();

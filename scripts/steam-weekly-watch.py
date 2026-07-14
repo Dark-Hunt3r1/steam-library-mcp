@@ -78,7 +78,7 @@ def main() -> int:
     try:
         send(process, {
             "jsonrpc": "2.0", "id": 1, "method": "initialize",
-            "params": {"protocolVersion": "2025-06-18", "capabilities": {}, "clientInfo": {"name": "steam-weekly-watch", "version": "0.3.0"}},
+            "params": {"protocolVersion": "2025-06-18", "capabilities": {}, "clientInfo": {"name": "steam-weekly-watch", "version": "1.0.0"}},
         })
         initialized = receive(process, 1)
         if "error" in initialized:

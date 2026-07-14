@@ -6,12 +6,12 @@
     "url": "https://github.com/Dark-Hunt3r1/steam-library-mcp",
     "source": "github"
   },
-  "version": "0.3.0",
+  "version": "1.0.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "steam-library-mcp",
-      "version": "0.3.0",
+      "version": "1.0.0",
       "transport": { "type": "stdio" },
       "environmentVariables": [
         {

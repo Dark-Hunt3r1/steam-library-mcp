@@ -4,9 +4,9 @@ No repository, package, registry entry, commit, or push is created by these inst
 
 ## How Versions Work
 
-Versions such as `0.3.0`, `0.4.0`, and `1.0.0` are cumulative releases, not separate editions. By default, `npm install steam-library-mcp` or `npx steam-library-mcp` uses the version tagged `latest`. npm normally retains older published versions, so a user can deliberately install one with `steam-library-mcp@0.3.0`. GitHub tags/releases can also show the history and release notes.
+Versions such as `0.3.0`, `1.0.0`, and `1.1.0` are cumulative releases, not separate editions. After registry publication, `npm install steam-library-mcp` or `npx steam-library-mcp` uses the version tagged `latest`. npm normally retains older published versions, so a user can deliberately install one with `steam-library-mcp@0.3.0`. GitHub tags/releases also show the history and release notes.
 
-If intermediate builds are never published/tagged, users will only see the versions that are actually released. `1.0.0` conventionally means the public interface and safety model are considered stable; it does not erase prior published releases.
+If intermediate builds are never published/tagged, users will only see the versions that are actually released. `1.0.0` means the documented tool interface and safety model are considered stable; it does not erase the earlier `0.3.0` GitHub release.
 
 ## Prepared Discovery Metadata
 
