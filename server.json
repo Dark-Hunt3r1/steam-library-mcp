@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.dark-hunt3r1/steam-library-mcp",
+  "description": "Steam library intelligence, wishlist watchtower, storage planning, and confirmed local actions.",
+  "repository": {
+    "url": "https://github.com/Dark-Hunt3r1/steam-library-mcp",
+    "source": "github"
+  },
+  "version": "0.3.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "steam-library-mcp",
+      "version": "0.3.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "STEAM_API_KEY",
+          "description": "The user's Steam Web API key.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "STEAM_ID_64",
+          "description": "The user's 17-digit SteamID64.",
+          "isRequired": true,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

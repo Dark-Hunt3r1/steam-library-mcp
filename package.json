@@ -1,0 +1,47 @@
+{
+  "name": "steam-library-mcp",
+  "version": "0.3.0",
+  "description": "Steam library intelligence, wishlist watchtower, storage planning, and confirmed local actions.",
+  "mcpName": "io.github.dark-hunt3r1/steam-library-mcp",
+  "type": "module",
+  "bin": {
+    "steam-library-mcp": "./dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "npm run build && node dist/index.js",
+    "start": "node dist/index.js",
+    "setup:accounts": "node scripts/discover-steam-accounts.mjs",
+    "setup:verify": "node scripts/verify-steam-config.mjs",
+    "qa:full": "node scripts/full-qa.mjs",
+    "weekly:report": "python scripts/steam-weekly-watch.py",
+    "test": "tsc -p tsconfig.test.json && node --test \"dist-test/test/**/*.test.js\"",
+    "check": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json --noEmit",
+    "prepack": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "scripts",
+    "README.md",
+    "server.json",
+    ".env.example",
+    "LICENSE"
+  ],
+  "license": "MIT",
+  "keywords": ["mcp", "steam", "wishlist", "game-library", "model-context-protocol"],
+  "repository": { "type": "git", "url": "https://github.com/Dark-Hunt3r1/steam-library-mcp.git" },
+  "homepage": "https://github.com/Dark-Hunt3r1/steam-library-mcp#readme",
+  "bugs": { "url": "https://github.com/Dark-Hunt3r1/steam-library-mcp/issues" }
+}

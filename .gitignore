@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist-test/
+.env
+.env.*
+!.env.example
+*.log
+__pycache__/
+*.pyc
+wishlist-state*.json
+local-db*.json
+action-history*.jsonl
+coverage/
+.qa-pack*/
+.full-qa-*.json
+.DS_Store
